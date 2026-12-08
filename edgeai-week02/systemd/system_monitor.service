@@ -1,0 +1,16 @@
+[Unit]
+Description=Edge AI Week 2 system monitoring service
+Wants=network-online.target
+After=network-online.target docker.service
+
+[Service]
+Type=simple
+User=edgeai
+WorkingDirectory=/home/edgeai/edgeai-week02
+ExecStart=/home/edgeai/edgeai-week02/.venv/bin/python /home/edgeai/edgeai-week02/system_monitor.py
+Restart=on-failure
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

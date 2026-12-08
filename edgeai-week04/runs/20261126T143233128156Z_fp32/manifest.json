@@ -1,0 +1,209 @@
+{
+  "run_id": "20261126T143233128156Z_fp32",
+  "ts": "2026-11-26T14:32:33.128156+00:00",
+  "device": "edgeai",
+  "kind": "fp32",
+  "model_sha256": "f579df740488a826ff3012f300b3d75d028ad3a3bd46fbdb36cc9614bf7b58d8",
+  "model_bytes": 13979104,
+  "labels_sha256": "536feacc519de3d418de26b2effb4d75694a8c4c0063e36499a46fa8061e2da9",
+  "dataset_sha256": "16cc98bfe710b1cdc640b883e49039e72d37dc44416b4cab10bbc30126f1d8ed",
+  "images": [
+    {
+      "file": "test_images/dog.jpg",
+      "sha256": "d4cb12ea8a768582562e1f1c0c930ea6fc4757f5b66551b986b41498efd75ca1"
+    },
+    {
+      "file": "test_images/bottle.jpg",
+      "sha256": "4d121c29c975418ff7bd90900cda74c49c89029c6e74d7fc0fbb415352f51b12"
+    },
+    {
+      "file": "test_images/bicycle.jpg",
+      "sha256": "c1eaaad13c965e34c080492ad25dcdecc93b992ebfc07c99db632b16d6fad837"
+    },
+    {
+      "file": "test_images/strawberry.jpg",
+      "sha256": "815acea6540f946c4b548fee840c6a5a10caf02249c1f310ae54d29cb4538cdd"
+    },
+    {
+      "file": "test_images/apple.jpg",
+      "sha256": "32578e4b8f79b62764e5bfba7894872b82930d59d105b189ee64c3ec521d9015"
+    },
+    {
+      "file": "test_images/cat.jpg",
+      "sha256": "f460e5a3b904e7169971ceed71f2732556c71b7379e27eb2b8ac1da768d368c4"
+    },
+    {
+      "file": "test_images/umbrella.jpg",
+      "sha256": "1484260b0ef8e42e66a4e8cd67e766afeffe7fa640b6b803d692f8ceb4f7a6b5"
+    },
+    {
+      "file": "test_images/laptop.jpg",
+      "sha256": "af773aa87e6652e28e59cdbd5cb8de227fa2b39f1fd5b18a88d29ba976710860"
+    },
+    {
+      "file": "test_images/banana.jpg",
+      "sha256": "29eea98e80aee78d5f73ad1d0978f651f99568eda90025eab296f83cc088fb60"
+    },
+    {
+      "file": "test_images/mug.jpg",
+      "sha256": "4d54bc3cb4278fd5c4a7e17ba70bd4df35e4af705ba92c71ded5cf8ed7563bf8"
+    }
+  ],
+  "scripts": {
+    "inference.py": "f0df5c3520fa3013b9dd0cd771e48b93f08262ee8b474d947c31b53d769db008",
+    "benchmark.py": "31271f4348376354c12ad4438523142b3d1679a7ab0cd2edc5364839ae38fa0d"
+  },
+  "hardware": "Raspberry Pi 5 Model B Rev 1.1",
+  "os": "Linux-6.18.50+rpt-rpi-2712-aarch64-with-glibc2.41",
+  "python": "3.13.5",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.7\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "packages": {
+    "ai-edge-litert": "2.1.0",
+    "numpy": "2.1.0",
+    "Pillow": "11.1.0"
+  },
+  "pip_freeze": "ai-edge-litert==2.1.0\nbackports.strenum==1.2.8\ncertifi==2026.10.23\nflatbuffers==25.12.19\ninfluxdb_client==1.48.0\nnumpy==2.1.0\npaho-mqtt==2.1.0\npillow==11.1.0\nprotobuf==7.36.2\npython-dateutil==4.0.0\npython-dotenv==1.0.1\nreactivex==6.1.1\nsetuptools==84.2.1\ntqdm==4.70.1\ntyping_extensions==4.16.0\ntzdata==2026.6\nurllib3==2.8.0",
+  "containers": "w03-nodered nodered/node-red:4.1.16-22\nw02-grafana grafana/grafana:11.6.5\nw02-mosquitto eclipse-mosquitto:2.0.22\nw02-influxdb influxdb:2.7.12\nportainer portainer/portainer-ce",
+  "method": {
+    "timer": "perf_counter_ns",
+    "quantiles": "nearest rank",
+    "runs_requested": 200,
+    "runs_measured": 200,
+    "first_inference_excluded": 1,
+    "warmup_discarded": 10,
+    "minimum_seconds": 0,
+    "wall_seconds": 6.655358873000296,
+    "image_order": "dataset.csv order, repeated cyclically",
+    "threads": 1,
+    "delegate": "disabled; built-in CPU kernels",
+    "preprocessing": "RGB bilinear 224x224, (pixel-127.5)/127.5",
+    "timed": "decode; resize/normalise/set_tensor; invoke; get/decode output",
+    "throughput": "measured samples / timed loop wall duration",
+    "exclusions": "model load, first inference, warmup, network, evaluation"
+  },
+  "note": "Active fan; Week 2 and 3 services running",
+  "before": {
+    "temp_c": 60.6,
+    "throttled": "throttled=0x0"
+  },
+  "after": {
+    "temp_c": 67.75,
+    "throttled": "throttled=0x0"
+  },
+  "startup": {
+    "load_allocate_ms": 0.505982,
+    "first_inference": {
+      "decode_ms": 10.526834,
+      "preprocess_ms": 3.611136,
+      "invoke_ms": 30.854149,
+      "postprocess_ms": 0.077649,
+      "total_ms": 45.069768,
+      "top1_index": 209,
+      "top1_label": "Labrador retriever",
+      "top1_score": 0.27509504556655884
+    },
+    "scope": "warm OS process; excludes Python startup and imports"
+  },
+  "summary": {
+    "decode_ms": {
+      "median": 1.1416965000000001,
+      "p90": 1.573651,
+      "p95": 3.591136
+    },
+    "preprocess_ms": {
+      "median": 1.9410315,
+      "p90": 2.181319,
+      "p95": 3.290376
+    },
+    "invoke_ms": {
+      "median": 29.535812999999997,
+      "p90": 29.655036,
+      "p95": 29.704221
+    },
+    "postprocess_ms": {
+      "median": 0.062175999999999995,
+      "p90": 0.064611,
+      "p95": 0.065426
+    },
+    "total_ms": {
+      "median": 32.623245,
+      "p90": 34.059766,
+      "p95": 36.459771
+    },
+    "throughput_hz": 30.050971527826597,
+    "accuracy": 0.5,
+    "evaluation_images": 10
+  },
+  "evaluation": [
+    {
+      "image": "test_images/dog.jpg",
+      "expected": 209,
+      "predicted": 209,
+      "score": 0.27509504556655884,
+      "correct": true
+    },
+    {
+      "image": "test_images/bottle.jpg",
+      "expected": 899,
+      "predicted": 622,
+      "score": 0.14191685616970062,
+      "correct": false
+    },
+    {
+      "image": "test_images/bicycle.jpg",
+      "expected": 672,
+      "predicted": 672,
+      "score": 0.5773372054100037,
+      "correct": true
+    },
+    {
+      "image": "test_images/strawberry.jpg",
+      "expected": 950,
+      "predicted": 950,
+      "score": 0.7450743913650513,
+      "correct": true
+    },
+    {
+      "image": "test_images/apple.jpg",
+      "expected": 949,
+      "predicted": 953,
+      "score": 0.4516695737838745,
+      "correct": false
+    },
+    {
+      "image": "test_images/cat.jpg",
+      "expected": 282,
+      "predicted": 986,
+      "score": 0.3188765048980713,
+      "correct": false
+    },
+    {
+      "image": "test_images/umbrella.jpg",
+      "expected": 880,
+      "predicted": 880,
+      "score": 0.9976154565811157,
+      "correct": true
+    },
+    {
+      "image": "test_images/laptop.jpg",
+      "expected": 621,
+      "predicted": 918,
+      "score": 0.24807706475257874,
+      "correct": false
+    },
+    {
+      "image": "test_images/banana.jpg",
+      "expected": 955,
+      "predicted": 955,
+      "score": 0.7319475412368774,
+      "correct": true
+    },
+    {
+      "image": "test_images/mug.jpg",
+      "expected": 505,
+      "predicted": 966,
+      "score": 0.1812346875667572,
+      "correct": false
+    }
+  ]
+}

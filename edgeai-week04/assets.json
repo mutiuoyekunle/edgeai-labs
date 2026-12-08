@@ -1,0 +1,22 @@
+[
+  {
+    "file": "models/fp32.tflite",
+    "url": "https://android.googlesource.com/platform/test/mlts/models/+/refs/tags/android-11.0.0_r31/assets/mobilenet_v2_1.0_224.tflite?format=TEXT",
+    "sha256": "f579df740488a826ff3012f300b3d75d028ad3a3bd46fbdb36cc9614bf7b58d8"
+  },
+  {
+    "file": "models/uint8.tflite",
+    "url": "https://android.googlesource.com/platform/test/mlts/models/+/refs/tags/android-11.0.0_r31/assets/mobilenet_v2_1.0_224_quant.tflite?format=TEXT",
+    "sha256": "f08d447cde49b4e0446428aa921aff0a14ea589fa9c5817b31f83128e9a43c1d"
+  },
+  {
+    "file": "labels.txt",
+    "url": "https://storage.googleapis.com/download.tensorflow.org/data/ImageNetLabels.txt",
+    "sha256": "536feacc519de3d418de26b2effb4d75694a8c4c0063e36499a46fa8061e2da9"
+  },
+  {
+    "file": "test_images/dog.jpg",
+    "url": "https://storage.googleapis.com/download.tensorflow.org/example_images/YellowLabradorLooking_new.jpg",
+    "sha256": "d4cb12ea8a768582562e1f1c0c930ea6fc4757f5b66551b986b41498efd75ca1"
+  }
+]

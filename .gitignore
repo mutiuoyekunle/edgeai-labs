@@ -1,0 +1,30 @@
+# Python environments
+.venv/
+venv/
+edgeai-env/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+passwd
+password_file
+passwords
+*_cred.json
+
+# Model weights
+*.pt
+*.tflite
+*.onnx
+
+# Video assets and archives
+*.mp4
+*.avi
+*.zip
+
+# System files
+.DS_Store

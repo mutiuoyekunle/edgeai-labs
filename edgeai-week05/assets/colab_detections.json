@@ -1,0 +1,213 @@
+{
+  "image": "frame_3s.jpg",
+  "image_size": [
+    960,
+    540
+  ],
+  "model": "yolo11n.pt",
+  "imgsz": 640,
+  "conf": 0.35,
+  "iou": 0.5,
+  "ultralytics": "8.4.224",
+  "boxes_in": "source-frame pixels, x1 y1 x2 y2",
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.8551,
+      "xyxy": [
+        250.9,
+        279.1,
+        324.1,
+        353.5
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.8469,
+      "xyxy": [
+        763.3,
+        265.2,
+        915.6,
+        341.6
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.7538,
+      "xyxy": [
+        666.9,
+        193.1,
+        746.5,
+        241.8
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.6953,
+      "xyxy": [
+        332.6,
+        421.3,
+        437.9,
+        539.1
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.6733,
+      "xyxy": [
+        534.1,
+        143.7,
+        604.6,
+        198.1
+      ]
+    },
+    {
+      "class_id": 10,
+      "class_name": "fire hydrant",
+      "score": 0.5899,
+      "xyxy": [
+        613.4,
+        494.8,
+        658.9,
+        540.0
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.556,
+      "xyxy": [
+        354.5,
+        192.0,
+        405.1,
+        248.1
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.5496,
+      "xyxy": [
+        612.1,
+        150.1,
+        690.1,
+        197.2
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.4848,
+      "xyxy": [
+        270.7,
+        155.9,
+        312.1,
+        193.9
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.4688,
+      "xyxy": [
+        108.9,
+        114.5,
+        140.8,
+        136.5
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.466,
+      "xyxy": [
+        673.4,
+        247.0,
+        719.9,
+        295.4
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.4555,
+      "xyxy": [
+        270.1,
+        203.2,
+        321.0,
+        255.0
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.4305,
+      "xyxy": [
+        472.8,
+        129.6,
+        523.8,
+        167.0
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.4216,
+      "xyxy": [
+        350.6,
+        157.7,
+        387.9,
+        193.8
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.3959,
+      "xyxy": [
+        784.3,
+        194.3,
+        935.6,
+        292.0
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.3629,
+      "xyxy": [
+        224.5,
+        118.2,
+        276.9,
+        144.4
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "score": 0.3546,
+      "xyxy": [
+        327.9,
+        138.5,
+        366.1,
+        166.6
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "score": 0.3527,
+      "xyxy": [
+        784.0,
+        194.0,
+        935.7,
+        292.3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "produced_by": "W05 Colab notebook, 2026/27",
+  "ultralytics": "8.4.224",
+  "opencv": "5.0.0",
+  "traffic_clip": "ua_detrac_10s.mp4",
+  "people_clip": "people_8s.mp4",
+  "reference_settings": {
+    "model": "yolo11n.pt",
+    "imgsz": 640,
+    "conf": 0.35,
+    "iou": 0.5
+  },
+  "benchmark_settings": {
+    "models": [
+      "yolo11n.pt",
+      "yolov8n.pt"
+    ],
+    "imgsz": 640,
+    "conf": 0.35,
+    "iou": 0.5,
+    "frames": 60,
+    "warmup": 5
+  },
+  "note": "Colab timings are not comparable with Raspberry Pi timings."
+}

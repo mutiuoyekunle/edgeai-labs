@@ -1,0 +1,17 @@
+ai-edge-litert==2.1.0
+backports.strenum==1.2.8
+certifi==2026.10.23
+flatbuffers==25.12.19
+influxdb_client==1.48.0
+numpy==2.1.0
+paho-mqtt==2.1.0
+pillow==11.1.0
+protobuf==7.36.2
+python-dateutil==4.0.0
+python-dotenv==1.0.1
+reactivex==6.1.1
+setuptools==84.2.1
+tqdm==4.70.1
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0

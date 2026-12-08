@@ -1,0 +1,110 @@
+{
+  "run_id": "20261126T121226325557Z_fp32",
+  "ts": "2026-11-26T12:12:26.325557+00:00",
+  "device": "edgeai",
+  "kind": "fp32",
+  "model_sha256": "f579df740488a826ff3012f300b3d75d028ad3a3bd46fbdb36cc9614bf7b58d8",
+  "model_bytes": 13979104,
+  "labels_sha256": "536feacc519de3d418de26b2effb4d75694a8c4c0063e36499a46fa8061e2da9",
+  "dataset_sha256": "de5277f1752a84449807210cadd044a877d2285416476eb320f6ab745fdee59d",
+  "images": [
+    {
+      "file": "test_images/dog.jpg",
+      "sha256": "d4cb12ea8a768582562e1f1c0c930ea6fc4757f5b66551b986b41498efd75ca1"
+    }
+  ],
+  "scripts": {
+    "inference.py": "f0df5c3520fa3013b9dd0cd771e48b93f08262ee8b474d947c31b53d769db008",
+    "benchmark.py": "31271f4348376354c12ad4438523142b3d1679a7ab0cd2edc5364839ae38fa0d"
+  },
+  "hardware": "Raspberry Pi 5 Model B Rev 1.1",
+  "os": "Linux-6.18.50+rpt-rpi-2712-aarch64-with-glibc2.41",
+  "python": "3.13.5",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.7\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "packages": {
+    "ai-edge-litert": "2.1.0",
+    "numpy": "2.1.0",
+    "Pillow": "11.1.0"
+  },
+  "pip_freeze": "ai-edge-litert==2.1.0\nbackports.strenum==1.2.8\ncertifi==2026.10.23\nflatbuffers==25.12.19\ninfluxdb_client==1.48.0\nnumpy==2.1.0\npaho-mqtt==2.1.0\npillow==11.1.0\nprotobuf==7.36.2\npython-dateutil==4.0.0\npython-dotenv==1.0.1\nreactivex==6.1.1\nsetuptools==84.2.1\ntqdm==4.70.1\ntyping_extensions==4.16.0\ntzdata==2026.6\nurllib3==2.8.0",
+  "containers": "w03-nodered nodered/node-red:4.1.16-22\nw02-grafana grafana/grafana:11.6.5\nw02-mosquitto eclipse-mosquitto:2.0.22\nw02-influxdb influxdb:2.7.12\nportainer portainer/portainer-ce",
+  "method": {
+    "timer": "perf_counter_ns",
+    "quantiles": "nearest rank",
+    "runs_requested": 200,
+    "runs_measured": 200,
+    "first_inference_excluded": 1,
+    "warmup_discarded": 10,
+    "minimum_seconds": 0,
+    "wall_seconds": 7.345266759999504,
+    "image_order": "dataset.csv order, repeated cyclically",
+    "threads": 1,
+    "delegate": "disabled; built-in CPU kernels",
+    "preprocessing": "RGB bilinear 224x224, (pixel-127.5)/127.5",
+    "timed": "decode; resize/normalise/set_tensor; invoke; get/decode output",
+    "throughput": "measured samples / timed loop wall duration",
+    "exclusions": "model load, first inference, warmup, network, evaluation"
+  },
+  "note": "Active fan; Week 2 and 3 services running",
+  "before": {
+    "temp_c": 59.5,
+    "throttled": "throttled=0x0"
+  },
+  "after": {
+    "temp_c": 65.55,
+    "throttled": "throttled=0x0"
+  },
+  "startup": {
+    "load_allocate_ms": 27.177662,
+    "first_inference": {
+      "decode_ms": 29.090291,
+      "preprocess_ms": 4.103981,
+      "invoke_ms": 31.940549,
+      "postprocess_ms": 0.076519,
+      "total_ms": 65.21134,
+      "top1_index": 209,
+      "top1_label": "Labrador retriever",
+      "top1_score": 0.27509504556655884
+    },
+    "scope": "warm OS process; excludes Python startup and imports"
+  },
+  "summary": {
+    "decode_ms": {
+      "median": 3.572453,
+      "p90": 3.674184,
+      "p95": 3.701555
+    },
+    "preprocess_ms": {
+      "median": 3.2246940000000004,
+      "p90": 3.245962,
+      "p95": 3.253833
+    },
+    "invoke_ms": {
+      "median": 29.614745,
+      "p90": 29.797828,
+      "p95": 29.833661
+    },
+    "postprocess_ms": {
+      "median": 0.062490500000000004,
+      "p90": 0.064741,
+      "p95": 0.066389
+    },
+    "total_ms": {
+      "median": 36.4889015,
+      "p90": 36.696086,
+      "p95": 36.747419
+    },
+    "throughput_hz": 27.22841886276347,
+    "accuracy": 1.0,
+    "evaluation_images": 1
+  },
+  "evaluation": [
+    {
+      "image": "test_images/dog.jpg",
+      "expected": 209,
+      "predicted": 209,
+      "score": 0.27509504556655884,
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+image,label_index
+test_images/dog.jpg,209
+test_images/bottle.jpg,899
+test_images/bicycle.jpg,672
+test_images/strawberry.jpg,950
+test_images/apple.jpg,949
+test_images/cat.jpg,282
+test_images/umbrella.jpg,880
+test_images/laptop.jpg,621
+test_images/banana.jpg,955
+test_images/mug.jpg,505
