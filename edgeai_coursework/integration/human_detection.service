@@ -1,0 +1,17 @@
+[Unit]
+Description=Edge AI human detection and MQTT publishing
+Wants=network-online.target
+After=network-online.target docker.service
+Requires=docker.service
+
+[Service]
+Type=simple
+User=edgeai
+WorkingDirectory=/home/edgeai/edgeai_coursework/vision
+ExecStart=/home/edgeai/edgeai_project/week7_camera/.venv-camera/bin/python /home/edgeai/edgeai_coursework/vision/live_preview.py --infer-every 4
+Restart=on-failure
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

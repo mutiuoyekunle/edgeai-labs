@@ -1,0 +1,15 @@
+{
+  "n_lags": 15,
+  "horizon_minutes": 30,
+  "alpha": 1.0,
+  "training_sessions": [
+    1,
+    2
+  ],
+  "testing_sessions": [
+    3,
+    4
+  ],
+  "training_windows": 664,
+  "testing_windows": 255
+}

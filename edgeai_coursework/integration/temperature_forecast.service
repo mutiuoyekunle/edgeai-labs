@@ -1,0 +1,17 @@
+[Unit]
+Description=Edge AI CPU temperature forecasting
+Wants=network-online.target
+After=network-online.target docker.service system_monitor.service
+Requires=docker.service
+
+[Service]
+Type=simple
+User=edgeai
+WorkingDirectory=/home/edgeai/edgeai_coursework/forecasting
+ExecStart=/home/edgeai/edgeai_coursework/forecasting/.venv/bin/python /home/edgeai/edgeai_coursework/forecasting/temperature_monitor.py
+Restart=on-failure
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
